@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codeforgia",
+  "version": "2.0.0",
+  "description": "GPT-6.3 engineering with isolated tasks, evidence-based review and bounded conflict resolution.",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CodeForgia",
+        "shortDescription": "GPT engineering with independent verification",
+        "category": "Developer Tools",
+        "defaultPrompt": "Use CodeForgia to implement and verify this change."
+      }
+    }
+  }
+}

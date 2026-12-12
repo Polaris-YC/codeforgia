@@ -1,0 +1,20 @@
+{
+  "name": "codeforgia-local",
+  "interface": {
+    "displayName": "CodeForgia Local"
+  },
+  "plugins": [
+    {
+      "name": "codeforgia",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codeforgia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

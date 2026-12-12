@@ -1,0 +1,13 @@
+# Example only. Review commands and budgets before using in a trusted checkout.
+budget = 1200
+test_weight = 0.3
+allow_exception = true
+overflow_percent = 1
+overflow_lines = 20
+interventions = 2
+attempts = 5
+integration_budget = 0
+protected = ["deploy"]
+
+[checks]
+unit = ["uv", "run", "--frozen", "python", "-m", "unittest", "discover", "-s", "tests"]

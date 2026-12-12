@@ -1,0 +1,17 @@
+{
+  "goal": "Reject invalid quantity inputs without changing valid totals.",
+  "tasks": [
+    {
+      "id": "quantity",
+      "title": "Validate quantity and add regression tests",
+      "paths": [
+        "src/quantity.py",
+        "tests/test_quantity.py"
+      ],
+      "criteria": {
+        "negative": "Negative quantities raise ValueError before any write.",
+        "valid": "Zero and positive integer quantities retain their previous totals."
+      }
+    }
+  ]
+}
